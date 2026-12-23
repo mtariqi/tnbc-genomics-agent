@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tnbc-genomics-agent
+# File        : pipeline.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 pipeline.py
 End-to-end TNBC RTK/nRTK redundancy analysis pipeline orchestrator.
