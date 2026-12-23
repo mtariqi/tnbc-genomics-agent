@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tnbc-genomics-agent
+# File        : modules/vcf_parser.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 vcf_parser.py
 Parses VCF files and extracts RTK/nRTK-relevant variants for TNBC analysis.

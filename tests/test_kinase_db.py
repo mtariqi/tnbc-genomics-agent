@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tnbc-genomics-agent
+# File        : tests/test_kinase_db.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 tests/test_kinase_db.py
 Unit tests for the curated kinase database.

@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tnbc-genomics-agent
+# File        : modules/kinase_db.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 RTK/nRTK Gene Database for TNBC Analysis
 Contains curated kinase information, pathway membership, and known inhibitors.

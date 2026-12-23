@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tnbc-genomics-agent
+# File        : modules/ai_agent.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 ai_agent.py
 AI reasoning layer: calls Claude (claude-sonnet-4-6) to synthesize variant
